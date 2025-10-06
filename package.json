@@ -1,0 +1,26 @@
+{
+  "name": "digital-aquarium-simulator",
+  "version": "1.0.0",
+  "description": "A terminal-based ecosystem simulator where fish evolve based on genetics and environmental factors",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node examples/basic-simulation.js",
+    "test": "jest",
+    "dev": "node --watch examples/basic-simulation.js"
+  },
+  "keywords": [
+    "ecosystem",
+    "simulation",
+    "genetics",
+    "aquarium",
+    "evolution"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
